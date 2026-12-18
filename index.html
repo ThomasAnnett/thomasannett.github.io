@@ -1,0 +1,14 @@
+---
+layout: default
+title: Notes
+---
+<p>A personal blog about design, technology, coffee and cars.</p>
+{% for post in site.posts %}
+<section>
+<time>{{ post.date | date: "%-d %B %Y" }}</time>
+<h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+{{ post.excerpt }}
+</section>
+{% else %}
+<section>First post coming soon.</section>
+{% endfor %}
